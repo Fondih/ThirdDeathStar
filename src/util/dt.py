@@ -1,9 +1,7 @@
 import time
 from contextlib import contextmanager
-
 import config as c
-from utils.singleton import Singleton
-
+from util.singleton import Singleton
 
 class Dt(metaclass=Singleton):
     def __init__(self):
