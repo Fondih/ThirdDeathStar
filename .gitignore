@@ -1,1 +1,17 @@
-/.idea
+# Python
+__pycache__/
+*.py[cod]
+
+# virtual environments
+.venv/
+venv/
+env/
+
+# editor settings
+.vscode/
+.idea/
+
+# operating system
+.DS_Store
+Thumbs.db
+desktop.ini
