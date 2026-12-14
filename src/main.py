@@ -1,7 +1,7 @@
 import pygame as pg
 import config as c
 import pygame.key
-
+from entity import Entity
 pygame.init()
 
 screen = pygame.display.set_mode((c.WIDTH, c.HEIGHT))
