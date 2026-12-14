@@ -1,6 +1,7 @@
 import pygame as pg
 import config as c
 import pygame.key
+from entity import Entity
 from util.dt import Dt
 
 pygame.init()
