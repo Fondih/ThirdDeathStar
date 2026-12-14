@@ -22,6 +22,8 @@ while running:
     screen.fill("black")
     enemy_1.update(screen)
     pygame.display.flip()
-    clock.tick(Dt.inst().tick())
+    print()
+    Dt().inst().tick()
+    clock.tick(Dt().inst().dt)
 
 pygame.quit()
