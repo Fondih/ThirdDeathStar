@@ -1,3 +1,5 @@
 WIDTH = 1280
 HEIGHT = 720
 CAPTION = "ThirdDeathStar"
+
+DT_MAX = 0.5

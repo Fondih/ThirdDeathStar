@@ -2,7 +2,10 @@ import pygame as pg
 import config as c
 import pygame.key
 from entity import Entity
+from util.dt import Dt
+
 pygame.init()
+Dt()
 
 screen = pygame.display.set_mode((c.WIDTH, c.HEIGHT))
 pygame.display.set_caption(c.CAPTION)
@@ -19,6 +22,6 @@ while running:
     screen.fill("black")
 
     pygame.display.flip()
-    clock.tick(60)  # limits FPS to 60
+    clock.tick(Dt.inst().tick())
 
 pygame.quit()
