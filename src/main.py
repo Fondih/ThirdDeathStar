@@ -1,7 +1,7 @@
 import pygame as pg
 import config as c
 import pygame.key
-from entity import Entity
+from entity.entity import Entity
 from util.dt import Dt
 
 pygame.init()
@@ -22,6 +22,8 @@ while running:
     screen.fill("black")
 
     pygame.display.flip()
-    clock.tick(Dt.inst().tick())
+    print()
+    Dt().inst().tick()
+    clock.tick(Dt().inst().dt)
 
 pygame.quit()

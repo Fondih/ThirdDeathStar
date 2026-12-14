@@ -3,10 +3,13 @@ from contextlib import contextmanager
 import config as c
 from util.singleton import Singleton
 
-class Dt(metaclass=Singleton):
+class Dt():
+    _instance = None
+
     def __init__(self):
         self.dt = 0
         self.prev_time = 0
+        type(self)._instance = self
 
     def tick(self):
         t_now = time.perf_counter()
@@ -24,3 +27,7 @@ class Dt(metaclass=Singleton):
             yield
         finally:
             self.reset_dt()
+
+    @classmethod
+    def inst(cls):
+        return cls._instance
